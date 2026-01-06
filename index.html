@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Web Spectaculaire - Effects & Animations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animé -->
+    <div class="animated-background"></div>
+    
+    <!-- Navigation Sticky -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">✨ Wasabrille</div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" class="nav-link">Accueil</a></li>
+                <li><a href="#cards" class="nav-link">Cartes</a></li>
+                <li><a href="#animations" class="nav-link">Animations</a></li>
+                <li><a href="#effects" class="nav-link">Effets</a></li>
+                <li><a href="#interactive" class="nav-link">Interactif</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title glitch-text">
+                <span class="word">Le Web Spectaculaire</span>
+            </h1>
+            <p class="hero-subtitle">Découvrez les merveilles du CSS et JavaScript modernes</p>
+            <button class="btn-primary" id="ctaButton">Explorer →</button>
+        </div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+    </section>
+
+    <!-- Section Cartes avec Effets -->
+    <section id="cards" class="cards-section">
+        <h2 class="section-title">Cartes Interactives</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h3>Styles Avancés</h3>
+                <p>Gradients, shadows, et transformations CSS3</p>
+                <div class="card-hover-effect"></div>
+            </div>
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Animations</h3>
+                <p>Keyframes, transitions fluides et parallaxe</p>
+                <div class="card-hover-effect"></div>
+            </div>
+            <div class="card">
+                <div class="card-icon">🎯</div>
+                <h3>Interactivité</h3>
+                <p>JavaScript pour des interactions dynamiques</p>
+                <div class="card-hover-effect"></div>
+            </div>
+            <div class="card">
+                <div class="card-icon">✨</div>
+                <h3>Effets Spéciaux</h3>
+                <p>Glow, blur, et effets de particules</p>
+                <div class="card-hover-effect"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Animations -->
+    <section id="animations" class="animations-section">
+        <h2 class="section-title">Galerie d'Animations</h2>
+        
+        <div class="animation-grid">
+            <!-- Bounce Animation -->
+            <div class="animation-box">
+                <div class="bounce-ball"></div>
+                <p>Bounce</p>
+            </div>
+
+            <!-- Rotate Animation -->
+            <div class="animation-box">
+                <div class="rotating-cube"></div>
+                <p>3D Rotation</p>
+            </div>
+
+            <!-- Pulse Animation -->
+            <div class="animation-box">
+                <div class="pulse-ring"></div>
+                <p>Pulse</p>
+            </div>
+
+            <!-- Slide Animation -->
+            <div class="animation-box">
+                <div class="sliding-text">Glissage →</div>
+                <p>Slide</p>
+            </div>
+
+            <!-- Gradient Animation -->
+            <div class="animation-box">
+                <div class="gradient-box"></div>
+                <p>Gradient Shift</p>
+            </div>
+
+            <!-- Wave Animation -->
+            <div class="animation-box">
+                <div class="wave-container">
+                    <div class="wave"></div>
+                </div>
+                <p>Wave</p>
+            </div>
+
+            <!-- Flip Animation -->
+            <div class="animation-box">
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">HTML</div>
+                        <div class="flip-card-back">CSS</div>
+                    </div>
+                </div>
+                <p>Flip</p>
+            </div>
+
+            <!-- Shimmer Animation -->
+            <div class="animation-box">
+                <div class="shimmer-text">Brillance</div>
+                <p>Shimmer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Effets -->
+    <section id="effects" class="effects-section">
+        <div class="effects-header">
+            <h2 class="section-title">Effets Visuels</h2>
+        </div>
+        
+        <div class="effects-grid">
+            <!-- Neon Glow -->
+            <div class="effect-card">
+                <div class="effect-icon">✨</div>
+                <h3 class="effect-title">Neon Glow</h3>
+                <div class="neon-box">Neon</div>
+                <p class="effect-description">Lueur fluorescente intense</p>
+            </div>
+
+            <!-- Glassmorphism -->
+            <div class="effect-card">
+                <div class="effect-icon">🔷</div>
+                <h3 class="effect-title">Glassmorphism</h3>
+                <div class="glass-box">Glass</div>
+                <p class="effect-description">Verre dépoli translucide</p>
+            </div>
+
+            <!-- Deep Shadow -->
+            <div class="effect-card">
+                <div class="effect-icon">🎯</div>
+                <h3 class="effect-title">Deep Shadow</h3>
+                <div class="shadow-box">Shadow</div>
+                <p class="effect-description">Ombre multidimensionnelle</p>
+            </div>
+
+            <!-- Blur Effect -->
+            <div class="effect-card">
+                <div class="effect-icon">💫</div>
+                <h3 class="effect-title">Blur Hover</h3>
+                <div class="blur-box">Blur</div>
+                <p class="effect-description">Flou dynamique au survol</p>
+            </div>
+
+            <!-- Gradient Border -->
+            <div class="effect-card">
+                <div class="effect-icon">🌈</div>
+                <h3 class="effect-title">Gradient Border</h3>
+                <div class="gradient-border-box">Border</div>
+                <p class="effect-description">Bordure dégradée animée</p>
+            </div>
+
+            <!-- Clip Path -->
+            <div class="effect-card">
+                <div class="effect-icon">✂️</div>
+                <h3 class="effect-title">Clip Path</h3>
+                <div class="clip-path-box">Clipbox</div>
+                <p class="effect-description">Formes géométriques découpées</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Interactive -->
+    <section id="interactive" class="interactive-section">
+        <h2 class="section-title">Zone Interactive</h2>
+        
+        <div class="interactive-container">
+            <!-- Particules Suiveur -->
+            <div class="particle-follower">
+                <div class="follower-text">Suivez votre souris! 🎯</div>
+                <canvas id="particleCanvas"></canvas>
+            </div>
+
+            <!-- Slider Interactif -->
+            <div class="slider-container">
+                <h3>Slider Couleur</h3>
+                <input type="range" id="colorSlider" min="0" max="360" value="0" class="color-slider">
+                <div id="colorBox" class="color-box"></div>
+            </div>
+
+            <!-- Button Animation -->
+            <div class="buttons-container">
+                <button class="btn-hover btn-hover-1">Hover me 1</button>
+                <button class="btn-hover btn-hover-2">Hover me 2</button>
+                <button class="btn-hover btn-hover-3">Hover me 3</button>
+            </div>
+
+            <!-- Text Animation -->
+            <div class="text-animation">
+                <h3 class="animated-text">Texte Animé</h3>
+                <p class="typing-text" id="typingText"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Statistiques -->
+    <section id="stats" class="stats-section">
+        <h2 class="section-title" data-text="Statistiques">Statistiques</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number" data-target="2500">0</div>
+                <div class="stat-label">Lignes de Code</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="150">0</div>
+                <div class="stat-label">Animations</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="100">0</div>
+                <div class="stat-label">% Responsive</div>
+                <span class="stat-symbol">%</span>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="7">0</div>
+                <div class="stat-label">Effets Avancés</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Galerie -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title wave-text">Galerie Showcase</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item" style="background: linear-gradient(135deg, #6366f1, #ec4899);">
+                <div class="gallery-overlay">
+                    <h3>Design Moderne</h3>
+                    <p>Créativité sans limites</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ec4899, #8b5cf6);">
+                <div class="gallery-overlay">
+                    <h3>Animations Fluides</h3>
+                    <p>Mouvement captivant</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #8b5cf6, #06b6d4);">
+                <div class="gallery-overlay">
+                    <h3>Effets Visuels</h3>
+                    <p>Technologie avancée</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #06b6d4, #6366f1);">
+                <div class="gallery-overlay">
+                    <h3>Responsive Design</h3>
+                    <p>Tous les appareils</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #6366f1, #ff006e);">
+                <div class="gallery-overlay">
+                    <h3>Performance</h3>
+                    <p>Optimisé au maximum</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #ff006e, #00f5ff);">
+                <div class="gallery-overlay">
+                    <h3>Futuriste</h3>
+                    <p>L'avenir du web</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Créé avec HTML, CSS et JavaScript - Aylan Haddouchi - 2026</p>
+            <div class="footer-links">
+                <a href="https://github.com/aylanh45pro/" class="footer-link">GitHub</a>
+                <a href="mailto:aylanhaddouchi@gmail.com" class="footer-link">Mail</a>
+                <a href="https://fr.linkedin.com/in/aylan-haddouchi-a60768309" class="footer-link">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-decorative"></div>
+    </footer>
+
+    <!-- Scroll Animation Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-bar"></div>
+    </div>
+
+    <!-- Bouton Thème -->
+    <button class="theme-toggle" id="themeToggle" title="Basculer le thème">
+        <span class="theme-icon">🌙</span>
+    </button>
+
+    <!-- Bouton Retour vers le Haut -->
+    <button class="back-to-top" id="backToTop" title="Retour en haut">
+        <span class="arrow-icon">↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
